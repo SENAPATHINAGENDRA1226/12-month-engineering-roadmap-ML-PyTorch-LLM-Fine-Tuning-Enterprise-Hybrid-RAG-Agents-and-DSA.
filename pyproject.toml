@@ -1,0 +1,39 @@
+[project]
+name = "ai-ml-12-month-journey"
+version = "0.1.0"
+description = "A portfolio monorepo for a 12-month AI and machine learning engineering journey."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "pandas",
+    "scikit-learn",
+    "xgboost",
+    "torch",
+    "fastapi",
+    "uvicorn[standard]",
+    "transformers",
+    "datasets",
+    "accelerate",
+    "peft",
+    "qdrant-client",
+    "langgraph",
+    "langchain-community",
+    "sqlalchemy",
+    "psycopg2-binary",
+    "deepeval",
+    "pytest",
+    "python-dotenv",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["03-rag-agents/evals"]
+python_files = ["test_*.py"]
+addopts = "-ra"

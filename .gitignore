@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+*.pt
+*.pth
+*.safetensors
+*.gguf
+*.bin
+qdrant_storage/
+*.db
+*.sqlite3
+.pytest_cache/
+.ipynb_checkpoints/

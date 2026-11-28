@@ -1,0 +1,17 @@
+[
+  {
+    "question": "How many active customers are in the database?",
+    "expected_source": "sql",
+    "ground_truth": "The answer should report the active customer count from the database."
+  },
+  {
+    "question": "What does the employee handbook say about annual leave?",
+    "expected_source": "pdf",
+    "ground_truth": "The answer should summarize the annual leave policy in the employee handbook."
+  },
+  {
+    "question": "Which product has the most support requests, and what troubleshooting steps does its guide recommend?",
+    "expected_source": "hybrid",
+    "ground_truth": "The answer should identify the product using support data and provide relevant troubleshooting guidance from its document."
+  }
+]
